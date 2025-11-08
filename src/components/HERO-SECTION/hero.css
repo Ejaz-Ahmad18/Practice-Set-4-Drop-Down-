@@ -1,0 +1,51 @@
+.cont {
+  background-color: rgb(246, 248, 248);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.all-card {
+  background-color: rgb(231, 231, 237);
+  min-height: 70vh;
+  padding: 20px;
+ 
+}
+
+.card {
+  background-color: rgb(252, 250, 250);
+  margin-top: 20px;
+  padding: 10px;
+  color: rgb(13, 12, 12);
+  border-radius: 5px;
+  text-align: left;
+   
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: green;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.arrow {
+  font-size: 12px;
+  margin-left: auto;
+}
+
+.card-body {
+  margin-top: 10px;
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
