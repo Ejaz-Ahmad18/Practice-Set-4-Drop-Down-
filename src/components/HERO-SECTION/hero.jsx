@@ -9,14 +9,14 @@ function Hero() {
     return (
         <div className="cont">
             <div className="all-card">
-                <h2>My Bookings</h2>
+                <h1>My Bookings</h1>
                 <p>View and manage your upcoming trips</p>
 
                 {/* Card 1 */}
                 <div className="card">
                     <div className="card-header" onClick={() => setOpen1(!open1)}>
                         <span className="status-dot"></span>
-                        <h5>Magic Of Kerala</h5>
+                        <h3>Magic Of Kerala</h3>
                         <span className="arrow">{open1 ? "▲" : "▼"}</span>
                     </div>
                     {open1 && (
@@ -33,7 +33,7 @@ function Hero() {
                 <div className="card">
                     <div className="card-header" onClick={() => setOpen2(!open2)}>
                         <span className="status-dot"></span>
-                        <h5>Summer Spiti Circuit with Chandratal</h5>
+                        <h3>Summer Spiti Circuit with Chandratal</h3>
                         <span className="arrow">{open2 ? "▲" : "▼"}</span>
                     </div>
                     {open2 && (
@@ -49,7 +49,7 @@ function Hero() {
                 <div className="card">
                     <div className="card-header" onClick={() => setOpen3(!open3)}>
                         <span className="status-dot"></span>
-                        <h5>Winter Spiti Valley</h5>
+                        <h3>Winter Spiti Valley</h3>
                         <span className="arrow">{open2 ? "▲" : "▼"}</span>
                     </div>
                     {open3 && (
